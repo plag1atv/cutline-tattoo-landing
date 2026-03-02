@@ -1,0 +1,342 @@
+{% extends "base.html" %}
+{% block title %}CUTLINE — Brutalist Tattoo Studio{% endblock %}
+
+{% block content %}
+<section class="stage">
+  <div class="wrap stage__grid">
+    <div class="stage__panel">
+      <div class="badgeRow">
+        <span class="badge">BRUTALISM</span>
+        <span class="badge badge--dim">LINE</span>
+        <span class="badge badge--dim">BLACK</span>
+        <span class="badge badge--dim">VOID</span>
+      </div>
+
+      <h1 class="title">
+        Тату, где <span class="cut">разрез</span> — это стиль.
+      </h1>
+
+      <p class="desc">
+        CUTLINE — студия графики и контраста. Мы проектируем тату как архитектуру:
+        сетка, форма, пустота, масса, дисциплина линии.
+      </p>
+
+      <div class="actions">
+        <a class="pill pill--hot" href="#contact">Записаться</a>
+        <a class="pill" href="#cases">Смотреть портфолио</a>
+      </div>
+
+      <div class="kpi">
+        <div class="kpi__item">
+          <div class="kpi__n">7+</div>
+          <div class="kpi__t">лет практики</div>
+        </div>
+        <div class="kpi__item">
+          <div class="kpi__n">1:1</div>
+          <div class="kpi__t">эскиз под тело</div>
+        </div>
+        <div class="kpi__item">
+          <div class="kpi__n">0%</div>
+          <div class="kpi__t">случайных решений</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage__board">
+      <div class="board">
+        <div class="board__head">
+          <div class="board__id">ДОСКА</div>
+          <div class="board__lamp"><span></span>OPEN</div>
+        </div>
+
+        <div class="board__body">
+          <div class="board__block">
+            <div class="board__label">СЛЕДУЮЩИЙ СЕАНС</div>
+            <div class="board__value">ЭТА НЕДЕЛЯ</div>
+          </div>
+
+          <div class="board__block">
+            <div class="board__label">СТИЛЬ</div>
+            <div class="board__value">LINE / BLACK / VOID</div>
+          </div>
+
+          <div class="board__block board__block--accent">
+            <div class="board__label">КОНСУЛЬТАЦИЯ</div>
+            <div class="board__value">БЕСПЛАТНО</div>
+          </div>
+
+          <div class="slashes" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cases">
+  <div class="mosaic">
+
+    <!-- TALL -->
+    <article class="shot shot--tall">
+      <div class="shot__meta">
+        <div class="shot__name">GEOMETRY GRID</div>
+        <div class="shot__tag">LINEWORK</div>
+      </div>
+      <img class="shot__img"
+           src="{{ url_for('static', filename='img/portfolio/p-01-tall.webp') }}"
+           alt="Тату linework: геометрическая сетка">
+    </article>
+
+    <!-- NORMAL -->
+    <article class="shot">
+      <div class="shot__meta">
+        <div class="shot__name">DARK SYMBOL</div>
+        <div class="shot__tag">VOID</div>
+      </div>
+      <img class="shot__img"
+           src="{{ url_for('static', filename='img/portfolio/p-02.webp') }}"
+           alt="Тату dark minimal: символ">
+    </article>
+
+    <!-- NORMAL -->
+    <article class="shot">
+      <div class="shot__meta">
+        <div class="shot__name">HEAVY MASS</div>
+        <div class="shot__tag">BLACKWORK</div>
+      </div>
+      <img class="shot__img"
+           src="{{ url_for('static', filename='img/portfolio/p-03.webp') }}"
+           alt="Тату blackwork: плотные заливки">
+    </article>
+
+    <!-- WIDE -->
+    <article class="shot shot--wide">
+      <div class="shot__meta">
+        <div class="shot__name">NEGATIVE SPACE</div>
+        <div class="shot__tag">MINIMAL</div>
+      </div>
+      <img class="shot__img"
+           src="{{ url_for('static', filename='img/portfolio/p-04-wide.webp') }}"
+           alt="Тату минимализм: негативное пространство">
+    </article>
+
+    <!-- NORMAL -->
+    <article class="shot">
+      <div class="shot__meta">
+        <div class="shot__name">SHARP LINE</div>
+        <div class="shot__tag">LINEWORK</div>
+      </div>
+      <img class="shot__img"
+           src="{{ url_for('static', filename='img/portfolio/p-05.webp') }}"
+           alt="Тату linework: тонкая линия">
+    </article>
+
+    <!-- NORMAL -->
+    <article class="shot">
+      <div class="shot__meta">
+        <div class="shot__name">BRUTAL MARK</div>
+        <div class="shot__tag">VOID</div>
+      </div>
+      <img class="shot__img"
+           src="{{ url_for('static', filename='img/portfolio/p-06.webp') }}"
+           alt="Тату брутальный знак">
+    </article>
+
+  </div>
+</section>
+
+<section class="section section--alt" id="system">
+  <div class="wrap">
+    <div class="head head--split">
+      <h2>Система работы</h2>
+      <div class="head__side">
+        <p>Брутализм — это порядок. Мы держим процесс: от идеи до заживления.</p>
+        <div class="rules">
+          <div class="rule"><b>01</b> Эскиз = под анатомию</div>
+          <div class="rule"><b>02</b> Контраст читается издалека</div>
+          <div class="rule"><b>03</b> Воздух важнее деталей</div>
+          <div class="rule"><b>04</b> Уход — часть результата</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="track">
+      <div class="node">
+        <div class="node__n">01</div>
+        <div class="node__t">Консультация</div>
+        <div class="node__d">Референсы, зона, размер. Скажем честно, что “сядет” лучше.</div>
+      </div>
+      <div class="node">
+        <div class="node__n">02</div>
+        <div class="node__t">Проектирование</div>
+        <div class="node__d">Сетка, пропорции, баланс массы и пустоты. Уточнение линии.</div>
+      </div>
+      <div class="node">
+        <div class="node__n">03</div>
+        <div class="node__t">Сеанс</div>
+        <div class="node__d">Стерильность, контроль глубины, скорость без суеты.</div>
+      </div>
+      <div class="node">
+        <div class="node__n">04</div>
+        <div class="node__t">Заживление</div>
+        <div class="node__d">Инструкция + связь. При необходимости — коррекция.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="masters">
+  <div class="wrap">
+    <div class="head">
+      <h2>Мастера</h2>
+      <p>Три направления — три характера. Каждый мастер отвечает за своё.</p>
+    </div>
+
+    <div class="roster">
+      <article class="member">
+        <div class="member__face">A</div>
+        <div class="member__body">
+          <div class="member__name">ASTRA</div>
+          <div class="member__role">LINE / GEOMETRY</div>
+          <p class="member__text">Чистая линия, геометрия, сетки. Минимализм, который выглядит “дорого”.</p>
+          <div class="tags">
+            <span>#linework</span><span>#geometry</span><span>#grid</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="member">
+        <div class="member__face member__face--alt">R</div>
+        <div class="member__body">
+          <div class="member__name">RIVET</div>
+          <div class="member__role">BLACK / CONTRAST</div>
+          <p class="member__text">Плотные заливки и сильные формы. Контраст и читаемость с расстояния.</p>
+          <div class="tags">
+            <span>#blackwork</span><span>#contrast</span><span>#mass</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="member">
+        <div class="member__face">V</div>
+        <div class="member__body">
+          <div class="member__name">VOID</div>
+          <div class="member__role">DARK / SYMBOLS</div>
+          <p class="member__text">Символы, метки, негатив. Точно, лаконично, в правильных местах.</p>
+          <div class="tags">
+            <span>#void</span><span>#symbols</span><span>#minimal</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="pricing">
+  <div class="wrap">
+    <div class="head head--split">
+      <h2>Прайс</h2>
+      <div class="head__side">
+        <p>Окончательная стоимость — после размеров/деталей. Депозит бронирует слот и входит в сумму.</p>
+      </div>
+    </div>
+
+    <div class="table">
+      <div class="row row--head">
+        <div>Пакет</div><div>Подходит</div><div>Включено</div><div>Цена</div>
+      </div>
+
+      <div class="row">
+        <div class="cellTitle">MIN</div>
+        <div>символ / малая линия</div>
+        <div>подготовка + перенос + уход</div>
+        <div class="cellPrice">от 7 200</div>
+      </div>
+
+      <div class="row row--hot">
+        <div class="cellTitle">MID</div>
+        <div>эскиз 1:1 + геометрия</div>
+        <div>проект + сеанс + контроль</div>
+        <div class="cellPrice">от 14 400</div>
+      </div>
+
+      <div class="row">
+        <div class="cellTitle">MAX</div>
+        <div>blackwork / крупная зона</div>
+        <div>сложный дизайн + 2+ сеанса</div>
+        <div class="cellPrice">от 28 000</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <h2>Запись</h2>
+      <p>Оставь заявку — мы предложим ближайшие слоты и уточним детали.</p>
+    </div>
+
+    <div class="duo">
+      <form class="form2" id="leadForm">
+        <div class="form2__row">
+          <label>
+            <span>Имя</span>
+            <input name="name" type="text" placeholder="Иван" required minlength="2">
+          </label>
+          <label>
+            <span>Контакт</span>
+            <input name="contact" type="text" placeholder="@telegram или 8..." required minlength="3">
+          </label>
+        </div>
+
+        <div class="form2__row">
+          <label>
+            <span>Стиль</span>
+            <select name="style" required>
+              <option value="">Выбери стиль</option>
+              <option>Linework</option>
+              <option>Blackwork</option>
+              <option>Dark Minimal</option>
+              <option>Geometry</option>
+            </select>
+          </label>
+          <label>
+            <span>Размер</span>
+            <select name="size" required>
+              <option value="">Выбери размер</option>
+              <option>MIN</option>
+              <option>MID</option>
+              <option>MAX</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Описание</span>
+          <textarea name="message" rows="5" placeholder="Идея, зона, размер, ссылки на референсы (если есть)"></textarea>
+        </label>
+
+        <div class="form2__foot">
+          <button class="pill pill--hot" type="submit">Отправить</button>
+          <div class="hint">Нажимая кнопку, ты соглашаешься на обработку данных для связи.</div>
+        </div>
+      </form>
+
+      <aside class="card2">
+        <div class="card2__top">
+          <div class="card2__k">STUDIO</div>
+          <div class="card2__v">CUTLINE</div>
+        </div>
+        <div class="card2__line"></div>
+        <div class="card2__row"><span>Город</span><b>Москва, Мясницкая улица, 46с7</b></div>
+        <div class="card2__row"><span>Часы</span><b>Пн-Сб: 12:00—20:00</b></div>
+        <div class="card2__row"><span>Связь</span><b>@cutline.studio</b></div>
+        <div class="card2__line"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}CUTLINE — Brutalist Tattoo Studio{% endblock %}</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <a class="skip" href="#content">К контенту</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="logo" href="/" aria-label="CUTLINE">
+        <!-- Новый кодовый логотип: более “резаный”, с штрихами и сеткой -->
+        <svg class="logo__mark" viewBox="0 0 240 64" role="img" aria-label="CUTLINE logo">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#B75D69"/>
+              <stop offset="1" stop-color="#774C60"/>
+            </linearGradient>
+            <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path d="M10 0H0V10" fill="none" stroke="rgba(234,205,194,0.14)" stroke-width="1"/>
+            </pattern>
+          </defs>
+
+          <rect x="2" y="2" width="236" height="60" rx="10" fill="#1A1423" stroke="#EACDC2" stroke-width="2"/>
+          <rect x="10" y="10" width="60" height="44" rx="8" fill="url(#grid)" stroke="rgba(234,205,194,0.22)"/>
+          <path d="M16 46 L62 18" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/>
+          <path d="M24 18 L60 46" stroke="rgba(234,205,194,0.75)" stroke-width="2" stroke-linecap="round"/>
+
+          <text x="150" y="40" text-anchor="middle"
+                font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto"
+                font-size="22" font-weight="900" fill="#EACDC2" letter-spacing="3">
+            CUTLINE
+          </text>
+        </svg>
+
+        <span class="logo__txt">
+          <span class="logo__name">CUTLINE</span>
+          <span class="logo__sub">brutalist tattoo studio</span>
+        </span>
+      </a>
+
+      <nav class="menu" aria-label="Навигация">
+        <a href="#cases">Портфолио</a>
+        <a href="#system">Система</a>
+        <a href="#masters">Мастера</a>
+        <a href="#pricing">Прайс</a>
+        <a href="#contact" class="pill pill--hot">Запись</a>
+      </nav>
+
+      <button class="menuBtn" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="drawer" id="mobileMenu" hidden>
+      <div class="wrap drawer__inner">
+        <a href="#cases">Портфолио</a>
+        <a href="#system">Система</a>
+        <a href="#masters">Мастера</a>
+        <a href="#pricing">Прайс</a>
+        <a href="#contact" class="pill pill--hot">Запись</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__left">
+        <div class="footer__brand">CUTLINE</div>
+        <div class="footer__meta">© <span id="year"></span> / Brutal Tattoo Studio</div>
+      </div>
+      <div class="footer__right">
+        <a href="#contact">Контакты</a>
+        <a href="#pricing">Прайс</a>
+        <a href="#system">Процесс</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
